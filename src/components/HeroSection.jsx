@@ -30,13 +30,14 @@ export function HeroSection({ onSearch }) {
       <div className="relative z-10 text-center text-white px-4 max-w-4xl mx-auto">
         <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
           Discover Amazing
-          <span className="block bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-orange-600">
             Recipes
           </span>
         </h1>
-        
+
         <p className="text-xl md:text-2xl mb-8 text-white/90 max-w-2xl mx-auto">
-          Share your culinary creations and discover thousands of delicious recipes from home cooks around the world
+          Share your culinary creations and discover thousands of delicious
+          recipes from home cooks around the world
         </p>
 
         {/* Search */}
@@ -52,9 +53,9 @@ export function HeroSection({ onSearch }) {
                 className="pl-12 pr-4 py-4 text-lg bg-white/95 backdrop-blur border-0 focus:ring-2 focus:ring-primary"
               />
             </div>
-            <Button 
-              type="submit" 
-              size="lg" 
+            <Button
+              type="submit"
+              size="lg"
               className="px-8 py-4 text-lg bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 border-0"
             >
               Search
